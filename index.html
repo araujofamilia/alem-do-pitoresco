@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<!-- Google Analytics (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-01X9HD6QHX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-01X9HD6QHX');
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Além do pitoresco | Anedotas da história da imprensa</title>
+    <meta name="description" content="Anedotas da história da imprensa conferidas em fonte e levadas além do pitoresco: o que cada fato curioso ensina sobre o jornalismo, à luz da teoria, e como usá-lo em sala.">
+    <link rel="canonical" href="https://araujofamilia.github.io/alem-do-pitoresco/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Artur Araujo">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:url" content="https://araujofamilia.github.io/alem-do-pitoresco/">
+    <meta property="og:title" content="Além do pitoresco | Anedotas da história da imprensa">
+    <meta property="og:description" content="Anedotas da história da imprensa conferidas em fonte e levadas além do pitoresco: o que cada fato curioso ensina sobre o jornalismo, à luz da teoria, e como usá-lo em sala.">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Além do pitoresco | Anedotas da história da imprensa">
+    <meta name="twitter:description" content="Anedotas da história da imprensa conferidas em fonte e levadas além do pitoresco: o que cada fato curioso ensina sobre o jornalismo, à luz da teoria, e como usá-lo em sala.">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --bg: #EEEEEE;
+            --card: #FFFFFF;
+            --ink: #12141C;
+            --muted: #5A6474;
+            --accent: #7A4E14;
+            --accent-strong: #5C3A0E;
+            --accent-soft: #F5ECDD;
+            --line: #D6D6D6;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg);
+            background-image: radial-gradient(rgba(0, 0, 0, 0.07) 1px, transparent 1px);
+            background-size: 22px 22px;
+            color: var(--ink);
+            line-height: 1.6;
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        header {
+            margin-bottom: 2.5rem;
+        }
+
+        .tagline {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 1rem;
+        }
+
+        .cursor {
+            display: inline-block;
+            width: 0.55em;
+            height: 1em;
+            background: var(--accent);
+            margin-left: 0.35em;
+            vertical-align: text-bottom;
+            animation: blink 1.1s steps(1) infinite;
+        }
+
+        @keyframes blink {
+            50% { opacity: 0; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .cursor { animation: none; }
+        }
+
+        h1 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 2.6rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            margin-bottom: 1rem;
+            line-height: 1.15;
+        }
+
+        .subtitle {
+            font-size: 1rem;
+            margin-bottom: 2rem;
+            max-width: 660px;
+        }
+
+        .subtitle a, .intro a, footer a {
+            color: var(--accent-strong);
+            text-underline-offset: 2px;
+        }
+
+        .meta {
+            font-size: 0.9rem;
+            color: var(--muted);
+            margin-bottom: 1.5rem;
+        }
+
+        .changelog {
+            display: inline-flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+            background: var(--accent-soft);
+            border: 1px solid var(--line);
+            border-radius: 6px;
+            padding: 0.5rem 0.9rem;
+            font-size: 0.82rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .changelog-atual,
+        .changelog-anteriores,
+        .changelog-contador {
+            flex-basis: 100%;
+            line-height: 1.55;
+        }
+
+        .changelog-anteriores summary {
+            cursor: pointer;
+            color: var(--accent-strong);
+            font-weight: 600;
+        }
+
+        .changelog-anteriores p {
+            margin-top: 0.75rem;
+        }
+
+        .changelog-contador {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+            color: var(--muted, #666);
+        }
+
+        .changelog-label {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.66rem;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--accent-strong);
+            background: var(--card);
+            padding: 0.15rem 0.5rem;
+            border-radius: 4px;
+        }
+
+        .hit-counter-inline {
+            margin-left: 0.4rem;
+            display: inline-flex;
+            align-items: center;
+        }
+
+        .hit-counter-inline img {
+            vertical-align: middle;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .stat {
+            display: flex;
+            flex-direction: column;
+            background: var(--card);
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            padding: 1rem 1.5rem;
+        }
+
+        .stat-number {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 1.9rem;
+            font-weight: 600;
+            color: var(--accent);
+            line-height: 1.2;
+            margin-bottom: 0.3rem;
+        }
+
+        .stat-label {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.68rem;
+            color: var(--muted);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            max-width: 200px;
+        }
+
+        .intro {
+            margin-bottom: 1.5rem;
+            max-width: 720px;
+        }
+
+        .toolbar {
+            background: var(--card);
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            padding: 1rem;
+            margin-bottom: 2.5rem;
+        }
+
+        #search-input {
+            width: 100%;
+            padding: 0.8rem;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.9rem;
+            color: var(--ink);
+            border: 1px solid var(--line);
+            border-radius: 6px;
+            background: var(--bg);
+        }
+
+        #search-input::placeholder {
+            color: #9AA5B1;
+        }
+
+        #search-input:focus {
+            outline: none;
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px rgba(122, 78, 20, 0.15);
+        }
+
+        .chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 0.8rem;
+        }
+
+        .chip {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.74rem;
+            padding: 0.35rem 0.8rem;
+            border-radius: 999px;
+            border: 1px solid var(--line);
+            background: var(--bg);
+            color: var(--ink);
+            cursor: pointer;
+        }
+
+        .chip:hover {
+            border-color: var(--accent);
+        }
+
+        .chip[aria-pressed="true"] {
+            background: var(--accent);
+            border-color: var(--accent);
+            color: #FFFFFF;
+        }
+
+        .chip:focus-visible, a:focus-visible, .back-to-top:focus-visible {
+            outline: 3px solid rgba(122, 78, 20, 0.4);
+            outline-offset: 2px;
+        }
+
+        .grupo {
+            margin-bottom: 3rem;
+        }
+
+        .grupo h2 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            letter-spacing: -0.01em;
+            padding-bottom: 0.5rem;
+            margin-bottom: 0.5rem;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .grupo-desc {
+            color: var(--muted);
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .caso {
+            background: var(--card);
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            border: 1px solid var(--line);
+            border-left: 3px solid var(--accent);
+            border-radius: 8px;
+            scroll-margin-top: 1rem;
+        }
+
+        .caso:target {
+            box-shadow: 0 0 0 3px rgba(122, 78, 20, 0.28);
+        }
+
+        .caso h3 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.12rem;
+            font-weight: 600;
+            line-height: 1.35;
+            margin-bottom: 0.8rem;
+        }
+
+        .caso p {
+            margin-bottom: 0.8rem;
+        }
+
+        .case-meta {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.7rem;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: var(--muted);
+            margin-bottom: 0.6rem;
+        }
+
+        .case-meta a, .case-sources a, .caso p a {
+            color: var(--accent-strong);
+            text-underline-offset: 2px;
+        }
+
+        .case-meta a:hover, .case-sources a:hover, .caso p a:hover, .subtitle a:hover, .intro a:hover, footer a:hover {
+            color: var(--accent);
+        }
+
+        .caso .case-sources {
+            font-size: 0.85rem;
+            color: var(--muted);
+            margin-bottom: 0;
+        }
+
+        .no-results {
+            text-align: center;
+            padding: 2rem;
+            color: var(--muted);
+        }
+
+        .fecho {
+            color: var(--muted);
+            font-size: 0.95rem;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        footer {
+            margin-top: 4rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--line);
+            font-size: 0.9rem;
+            color: var(--muted);
+            text-align: center;
+        }
+
+        .back-to-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background: var(--accent);
+            color: #FFFFFF;
+            border: none;
+            width: 50px;
+            height: 50px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1.2rem;
+            display: none;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .back-to-top:hover {
+            opacity: 0.85;
+        }
+
+        .back-to-top.show {
+            display: flex;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 1rem;
+            }
+
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            .stat-number {
+                font-size: 1.5rem;
+            }
+        }
+        .leia-tambem, .autor { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 1.5rem; margin-bottom: 1.5rem; }
+        .leia-tambem { border-left: 3px solid var(--accent); }
+        .leia-tambem .rotulo, .autor .rotulo { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-strong); margin-bottom: 0.5rem; }
+        .leia-tambem h3, .autor h2 { font-family: 'Space Grotesk', sans-serif; font-size: 1.15rem; font-weight: 600; margin-bottom: 0.6rem; }
+        .leia-tambem p, .autor p { margin-bottom: 0.8rem; }
+        .leia-tambem p:last-child, .autor p:last-child { margin-bottom: 0; }
+        .leia-tambem a, .autor a, .meta a { color: var(--accent-strong); text-underline-offset: 2px; }
+        .leia-tambem a:hover, .autor a:hover, .meta a:hover { color: var(--accent); }
+
+    
+        .ver-imagem { display:flex; flex-wrap:wrap; gap:0.5rem; align-items:center; margin:0.6rem 0 1rem; font-size:0.85rem; }
+        .ver-imagem span { font-family:'JetBrains Mono', monospace; font-size:0.7rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--muted); }
+        .ver-imagem a { display:inline-block; background:var(--accent-soft); color:var(--accent-strong); border:1px solid var(--accent); border-radius:999px; padding:0.25rem 0.8rem; text-decoration:none; font-weight:500; }
+        .ver-imagem a:hover { background:var(--accent); color:#fff; }
+        .fotos { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:0.8rem; margin:0.8rem 0 1.2rem; }
+        .fotos figure, figure.diagrama { margin:0; }
+        .fotos img { width:100%; height:220px; object-fit:cover; border-radius:6px; border:1px solid var(--line); display:block; background:var(--line); }
+        figure.diagrama { margin:1rem 0 1.2rem; }
+        .fotos figcaption, figure.diagrama figcaption { font-size:0.78rem; color:var(--muted); margin-top:0.35rem; line-height:1.4; }
+        .fotos figcaption a { color:var(--muted); }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="tagline">Anedotas da história da imprensa · e o que elas ensinam<span class="cursor" aria-hidden="true"></span></div>
+            <h1>Além do pitoresco</h1>
+            <p class="subtitle">Fatos curiosos da história do jornalismo e da imprensa, conferidos em fonte e levados além da curiosidade: o que cada um ensina sobre o ofício, à luz da teoria, e como usá-lo em sala. Uma entrada nova por semana.</p>
+            <div class="meta"><strong><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/professorarturaraujo/">Artur Araújo</a></strong> · Jornalismo, PUC-Campinas · <a target="_blank" rel="noopener noreferrer" href="https://professorarturaraujo.com">professorarturaraujo.com</a><br>Inaugurado em 13 de dezembro de 2026</div>
+            <div class="changelog">
+                <span class="changelog-label">O que mudou</span>
+                <div class="changelog-atual">13 de dezembro de 2026: inauguração do arquivo, com a primeira entrada: Alcindo Guanabara e o artigo sobre Cristo (&ldquo;a favor ou contra?&rdquo;), conferida no Sodré, em quatro discursos da Academia Brasileira de Letras e na conferência de Cícero Sandroni, com linha do tempo das versões e roteiro para a aula de profissionalização do jornalismo.</div>
+                <div class="changelog-contador">
+                    <span class="hit-counter-inline">
+                    <img src="https://hits.sh/araujofamilia.github.io/alem-do-pitoresco/.svg?style=flat-square&amp;label=leituras&amp;color=0e1420&amp;labelColor=7a4e14" alt="Número de leituras desta página" width="70" height="20" loading="lazy">
+                    </span>
+                </div>
+            </div>
+            <div class="hero-stats"><div class="stat"><div class="stat-number" id="stat-entradas">...</div><div class="stat-label">Entradas no arquivo</div></div><div class="stat"><div class="stat-number" id="stat-documentados">...</div><div class="stat-label">Fatos documentados</div></div><div class="stat"><div class="stat-number" id="stat-disputados">...</div><div class="stat-label">Atribuídos, disputados ou lenda</div></div></div>
+        </header>
+
+        <main>
+            <p class="intro">Cada entrada parte de um fato anedótico da história da imprensa e diz, antes de tudo, o que se sabe dele: se é documentado, atribuído ou lenda, e quem o conta. Depois vem o que interessa: a dimensão que vai além do pitoresco, com os autores da história e da teoria do jornalismo, o que o fato diz sobre o jornalismo de hoje e um roteiro para a sala. Citação literal só curta e com página; o resto é paráfrase. O arquivo acompanha a disciplina História do Jornalismo, na PUC-Campinas.</p>
+
+            <div class="toolbar" role="search">
+                <input type="text" id="search-input" placeholder="Buscar por jornalista, jornal, período ou conceito" aria-label="Buscar">
+                <div class="chips" id="chips" aria-label="Filtrar por período"></div>
+            </div>
+            <div id="no-results" class="no-results hidden">Nada corresponde à busca e ao filtro escolhidos. Apague a busca ou escolha Todos.</div>
+
+            <section class="grupo" id="entradas">
+                <h2>Entradas</h2>
+                <p class="grupo-desc">Da mais recente para a mais antiga.</p>
+
+                <article class="caso" id="alcindo-guanabara-a-favor-ou-contra" data-tipo="Primeira República" data-status="disputado">
+                    <div class="case-meta">Primeira República · narrada em 1920 · fato atribuído e contestado</div>
+                    <h3>&ldquo;A favor ou contra?&rdquo;: Alcindo Guanabara e o artigo sobre Cristo</h3>
+                    <p class="ver-imagem"><span>Veja na fonte:</span> <a target="_blank" rel="noopener noreferrer" href="https://academia.org.br/sites/default/files/publicacoes/arquivos/revista-brasileira-40.pdf">Cícero Sandroni, conferência na ABL (Revista Brasileira 40)</a> <a target="_blank" rel="noopener noreferrer" href="https://www.academia.org.br/academicos/americo-jacobina-lacombe/discurso-de-posse">Lacombe, posse na ABL (1974)</a> <a target="_blank" rel="noopener noreferrer" href="https://www.academia.org.br/academicos/raimundo-magalhaes-junior/discurso-de-posse">Magalhães Júnior, posse na ABL (1956)</a></p>
+
+                    <p><strong>O fato.</strong> Alcindo Guanabara (Magé, 1865; Rio de Janeiro, 1918) foi um dos jornalistas mais conhecidos da Primeira República: propagandista da República, preso na ilha de Fernando de Noronha pela campanha contra o governo Prudente de Morais, deputado, redator e diretor de vários jornais e fundador da cadeira 19 da Academia Brasileira de Letras. Com a morte dele, a cadeira foi para o arcebispo de Mariana, D. Silvério Gomes Pimenta. Na posse, em 28 de maio de 1920, quem recebeu o arcebispo foi Carlos de Laet, presidente da Academia, católico militante e polemista temido. No discurso, Laet contou sem dizer nomes que, num jornal cujo redator-chefe costumava publicar artigos religiosos na Semana Santa, um ano ele não pôde escrever; chamaram para substituí-lo um jornalista experiente, acertaram o tamanho do artigo, o lugar e o preço, e o articulista, antes de sair, quis saber se o texto sobre Cristo era &ldquo;pró ou contra&rdquo;. A história foi contada na posse do sucessor de Alcindo, e grudou nele: Nelson Werneck Sodré registra que a narração de Laet foi o que mais ajudou a fixar essa imagem (<em>História da imprensa no Brasil</em>, 1966, p. 402).</p>
+
+                    <p><strong>Documentado, atribuído ou lenda?</strong> Atribuído e contestado há mais de cem anos. Félix Pacheco contestou a versão de Laet logo em seguida, segundo Sodré. Na ABL, em 1956, Raimundo Magalhães Júnior chamou a história de improvável e já desmentida com boas razões, mas reconheceu que nem por isso deixava de ser expressiva. Em janeiro de 1965, no centenário de Alcindo, uma crônica de M. Paulo Filho e uma carta de Fernando Segismundo no <em>Correio da Manhã</em> deram outra versão: a pergunta teria existido, mas para afinar o artigo com a fé do dono do <em>Jornal do Commercio</em>, José Carlos Rodrigues, que não era católico (Sodré, nota 283). Em 1974, Américo Jacobina Lacombe, ao assumir a mesma cadeira 19, negou que Alcindo tenha feito a pergunta e atribuiu a Tobias Monteiro, então redator-chefe do <em>Jornal do Commercio</em>, a versão certa: alguém quis saber, com ironia, se o artigo podia ser escrito do ponto de vista católico, porque Rodrigues era tido como protestante. Detalhe que vale a aula: Sodré diz que Tobias Monteiro não deu versão diferente na essência, e Lacombe diz o contrário. As fontes divergem até sobre o desmentido. O mais provável é que algum episódio tenha acontecido; a frase, com o sentido cínico que ficou, é atribuída e disputada.</p>
+
+                    <figure class="diagrama"><svg viewBox="0 0 760 300" role="img" aria-label="Linha do tempo das versões da anedota: 1918, morte de Alcindo; 1920, Laet conta a história na posse de D. Silvério; 1956, Magalhães Júnior a chama de improvável; 1965, Correio da Manhã traz a versão da fé do dono do jornal; 1966, Sodré registra a anedota e as versões; 1974, Lacombe nega e dá a versão de Tobias Monteiro." xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block"><rect width="760" height="300" fill="#FFFFFF"/><text x="380" y="30" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="17" font-weight="600" fill="#12141C">Uma frase, seis tempos: quem contou e o que mudou</text><line x1="40" y1="150" x2="720" y2="150" stroke="#7A4E14" stroke-width="3"/><g font-family="Inter, sans-serif" fill="#12141C"><circle cx="70" cy="150" r="8" fill="#5A6474"/><text x="70" y="128" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600">1918</text><text x="70" y="180" text-anchor="middle" font-size="12">Morre</text><text x="70" y="196" text-anchor="middle" font-size="12">Alcindo</text><circle cx="185" cy="150" r="10" fill="#7A4E14"/><text x="185" y="128" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600">1920</text><text x="185" y="180" text-anchor="middle" font-size="12">Laet conta,</text><text x="185" y="196" text-anchor="middle" font-size="12">sem nomes,</text><text x="185" y="212" text-anchor="middle" font-size="12">na posse do</text><text x="185" y="228" text-anchor="middle" font-size="12">sucessor</text><circle cx="315" cy="150" r="8" fill="#7A4E14"/><text x="315" y="128" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600">1956</text><text x="315" y="180" text-anchor="middle" font-size="12">Magalhães Jr.:</text><text x="315" y="196" text-anchor="middle" font-size="12">improvável,</text><text x="315" y="212" text-anchor="middle" font-size="12">mas expressiva</text><circle cx="445" cy="150" r="8" fill="#7A4E14"/><text x="445" y="128" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600">1965</text><text x="445" y="180" text-anchor="middle" font-size="12">Correio da Manhã:</text><text x="445" y="196" text-anchor="middle" font-size="12">a pergunta era</text><text x="445" y="212" text-anchor="middle" font-size="12">sobre a fé do dono</text><circle cx="565" cy="150" r="8" fill="#7A4E14"/><text x="565" y="128" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600">1966</text><text x="565" y="180" text-anchor="middle" font-size="12">Sodré: a anedota</text><text x="565" y="196" text-anchor="middle" font-size="12">fixou a imagem;</text><text x="565" y="212" text-anchor="middle" font-size="12">registra as versões</text><circle cx="685" cy="150" r="8" fill="#7A4E14"/><text x="685" y="128" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600">1974</text><text x="685" y="180" text-anchor="middle" font-size="12">Lacombe: não</text><text x="685" y="196" text-anchor="middle" font-size="12">é verdade; versão</text><text x="685" y="212" text-anchor="middle" font-size="12">de Tobias Monteiro</text></g><text x="380" y="272" text-anchor="middle" font-family="Inter, sans-serif" font-size="12.5" fill="#5A6474">Quanto mais tempo passa, mais a história é desmentida, e mais ela é repetida.</text></svg><figcaption>Diagrama do autor: as versões da anedota e quem as contou, de 1920 a 1974.</figcaption></figure>
+
+                    <p><strong>Além do pitoresco.</strong> Verdadeira ou não, a pergunta acerta num ponto que o cinismo da anedota esconde: no jornal organizado como empresa, o artigo de fundo não é a opinião de quem o escreve, é a opinião da casa. Sodré lê a virada do século 19 para o 20 como a passagem da pequena imprensa, de opinião e de partido, para a grande imprensa empresarial; nessa passagem, o jornalista vira assalariado e a opinião vira um serviço que se encomenda com tamanho, lugar e preço, como na história de Laet. Habermas descreve o mesmo movimento na Europa: a imprensa que nasceu como prolongamento do debate entre cidadãos passa a ser um negócio que vende leitores a anunciantes. E Alcindo, diz Sodré, sabia disso e sofria com isso: num depoimento recolhido por Gilberto Amado, aconselha um jovem colega a se defender, para não ser espremido e mantido numa posição subalterna (p. 402).</p>
+                    <p>Daí a questão ética. O editorial de hoje sai sem assinatura justamente porque fala pela empresa: quem o redige empresta a pena, não a convicção. O Código de Ética dos Jornalistas Brasileiros (Fenaj, 2007) dá ao profissional, no artigo 13, a cláusula de consciência: o direito de recusar tarefas que contrariem o código ou que agridam as suas convicções. A pergunta atribuída a Alcindo é o avesso dessa cláusula, porque quem pergunta &ldquo;a favor ou contra?&rdquo; já abriu mão de recusar. E a cláusula só funciona se o jornal fizer a sua parte: separar opinião de informação e dizer ao leitor qual é qual.</p>
+                    <p>A anedota também ensina método. Ela sobreviveu porque era útil: contada de geração em geração nas redações, como lembra Cícero Sandroni, funciona como fábula moral que separa o jornalista da pena de aluguel. Barbie Zelizer descreve os jornalistas como uma comunidade interpretativa, que se define pelas histórias que conta sobre si mesma. Por isso a história diz tanto sobre quem a repete (um católico militante na Academia, em 1920; jornalistas que queriam se distinguir da imprensa venal da Primeira República) quanto sobre Alcindo. Em história da imprensa, a anedota é fonte, mas fonte sobre quem conta.</p>
+                    <p>Hoje a pergunta voltou, sem cinismo e sem ninguém por trás: &ldquo;a favor ou contra?&rdquo; é exatamente o comando que se dá a uma inteligência artificial para gerar um texto de opinião sob encomenda. A máquina não tem convicção a ferir nem cláusula de consciência a invocar. O que a anedota de 1920 punha em dúvida, a sinceridade de quem escreve, passa a depender por inteiro da casa que publica e responde pelo texto.</p>
+
+                    <p><strong>Para a sala.</strong> Aula 4 das duas turmas (manhã, 8 de março; noite, 10 de março), sobre a consolidação do jornalismo como prática profissional, com eco na aula 2 (a notícia como mercadoria). 1. A pergunta solta: projetar só a frase e o contexto mínimo (um artigo de Semana Santa encomendado a um jornalista no começo do século 20) e pedir que a turma diga se aquilo é escândalo ou profissionalismo. 2. As versões: em duplas, cada uma com uma das versões (Laet, 1920; Magalhães Júnior, 1956; <em>Correio da Manhã</em>, 1965; Sodré, 1966; Lacombe, 1974), montar no quadro a linha do tempo de quem contou, com que interesse e o que muda na pergunta. 3. O conceito: ligar o caso ao jornal como empresa (Sodré), ao editorial como voz da casa e ao artigo 13 do Código de Ética. 4. O agora: pedir a uma inteligência artificial um editorial a favor e outro contra o mesmo tema da cidade e discutir quem é o autor da opinião em cada um.</p>
+
+                    <p class="case-sources">Fontes: SODRÉ, Nelson Werneck. <em>História da imprensa no Brasil</em>. Rio de Janeiro: Civilização Brasileira, 1966, p. 402 e 403 e nota 283 · LAET, Carlos de. Discurso de recepção de D. Silvério Gomes Pimenta na Academia Brasileira de Letras, 28 de maio de 1920 (<a target="_blank" rel="noopener noreferrer" href="https://find.library.upenn.edu/catalog/9977899025403681">registro do folheto</a>) · <a target="_blank" rel="noopener noreferrer" href="https://www.academia.org.br/academicos/raimundo-magalhaes-junior/discurso-de-posse">MAGALHÃES JÚNIOR, Raimundo. Discurso de posse na ABL, 6 de novembro de 1956</a> · <a target="_blank" rel="noopener noreferrer" href="https://www.academia.org.br/academicos/americo-jacobina-lacombe/discurso-de-posse">LACOMBE, Américo Jacobina. Discurso de posse na ABL, 2 de julho de 1974</a> · <a target="_blank" rel="noopener noreferrer" href="https://academia.org.br/sites/default/files/publicacoes/arquivos/revista-brasileira-40.pdf">SANDRONI, Cícero. Alcindo Guanabara e o jornalismo do seu tempo. <em>Revista Brasileira</em>, ABL, n. 40, p. 59 a 75</a> · <a target="_blank" rel="noopener noreferrer" href="https://fenaj.org.br/wp-content/uploads/2016/08/codigo_de_etica_dos_jornalistas_brasileiros.pdf">FENAJ. Código de Ética dos Jornalistas Brasileiros, 2007, art. 13</a> · HABERMAS, Jürgen. <em>Mudança estrutural da esfera pública</em>. Rio de Janeiro: Tempo Brasileiro, 1984 · ZELIZER, Barbie. Journalists as interpretive communities. <em>Critical Studies in Mass Communication</em>, v. 10, n. 3, p. 219 a 237, 1993. Conferido em 13 de dezembro de 2026.</p>
+                </article>
+            </section>
+            <p class="fecho">Tem uma anedota da história da imprensa que merece ir além do pitoresco? Escreva para o autor pelo <a target="_blank" rel="noopener noreferrer" href="https://professorarturaraujo.com">site</a>.</p>
+        </main>
+
+        <footer>
+            <p>Além do pitoresco · anedotas da história da imprensa · Artur Araújo · <a target="_blank" rel="noopener noreferrer" href="https://araujofamilia.github.io/guia-fontes-digitais/guia-fontes-digitais.html">Guia de Fontes Digitais</a></p>
+            <button class="back-to-top" id="back-to-top" aria-label="Voltar ao topo">↑</button>
+        </footer>
+    </div>
+
+    <script>
+        const items = Array.from(document.querySelectorAll('.caso'));
+        document.getElementById('stat-entradas').textContent = items.length;
+        document.getElementById('stat-documentados').textContent = items.filter(c => c.dataset.status === 'documentado').length;
+        document.getElementById('stat-disputados').textContent = items.filter(c => c.dataset.status !== 'documentado').length;
+
+        const normaliza = t => t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+        items.forEach(c => { c.dataset.texto = normaliza(c.textContent); });
+        const busca = document.getElementById('search-input');
+        const vazio = document.getElementById('no-results');
+        let tipoAtivo = 'Todos';
+        function filtrar() {
+            const q = normaliza(busca.value.trim());
+            let visiveis = 0;
+            items.forEach(c => {
+                const passa = (tipoAtivo === 'Todos' || c.dataset.tipo === tipoAtivo) && (!q || c.dataset.texto.includes(q));
+                c.classList.toggle('hidden', !passa);
+                if (passa) visiveis++;
+            });
+            vazio.classList.toggle('hidden', visiveis > 0);
+        }
+        const chips = document.getElementById('chips');
+        ['Todos', ...new Set(items.map(c => c.dataset.tipo))].forEach(tipo => {
+            const b = document.createElement('button');
+            b.type = 'button';
+            b.className = 'chip';
+            b.textContent = tipo;
+            b.setAttribute('aria-pressed', tipo === 'Todos' ? 'true' : 'false');
+            b.addEventListener('click', () => {
+                tipoAtivo = tipo;
+                chips.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
+                filtrar();
+            });
+            chips.appendChild(b);
+        });
+        busca.addEventListener('input', filtrar);
+        const topo = document.getElementById('back-to-top');
+        window.addEventListener('scroll', () => { topo.classList.toggle('show', window.pageYOffset > 300); });
+        topo.addEventListener('click', () => { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+    </script>
+</body>
+</html>
