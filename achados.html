@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<!-- Google Analytics (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-01X9HD6QHX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-01X9HD6QHX');
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Achados da semana | História do Jornalismo</title>
+    <meta name="description" content="Documentos, acervos e casos, antigos e de agora, que ajudam a entender como o jornalismo chegou até aqui, conferidos em fonte. Nova leva toda semana, da disciplina História do Jornalismo da PUC-Campinas.">
+    <link rel="canonical" href="https://araujofamilia.github.io/alem-do-pitoresco/achados.html">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Artur Araujo">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:url" content="https://araujofamilia.github.io/alem-do-pitoresco/achados.html">
+    <meta property="og:title" content="Achados da semana | História do Jornalismo">
+    <meta property="og:description" content="Documentos, acervos e casos, antigos e de agora, que ajudam a entender como o jornalismo chegou até aqui, conferidos em fonte. Nova leva toda semana, da disciplina História do Jornalismo da PUC-Campinas.">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Achados da semana | História do Jornalismo">
+    <meta name="twitter:description" content="Documentos, acervos e casos, antigos e de agora, que ajudam a entender como o jornalismo chegou até aqui, conferidos em fonte. Nova leva toda semana, da disciplina História do Jornalismo da PUC-Campinas.">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --bg: #EEEEEE;
+            --card: #FFFFFF;
+            --ink: #12141C;
+            --muted: #5A6474;
+            --accent: #7A4E14;
+            --accent-strong: #5C3A0E;
+            --accent-soft: #F5ECDD;
+            --line: #D6D6D6;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg);
+            background-image: radial-gradient(rgba(0, 0, 0, 0.07) 1px, transparent 1px);
+            background-size: 22px 22px;
+            color: var(--ink);
+            line-height: 1.6;
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        header {
+            margin-bottom: 2.5rem;
+        }
+
+        .tagline {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 1rem;
+        }
+
+        .cursor {
+            display: inline-block;
+            width: 0.55em;
+            height: 1em;
+            background: var(--accent);
+            margin-left: 0.35em;
+            vertical-align: text-bottom;
+            animation: blink 1.1s steps(1) infinite;
+        }
+
+        @keyframes blink {
+            50% { opacity: 0; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .cursor { animation: none; }
+        }
+
+        h1 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 2.6rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            margin-bottom: 1rem;
+            line-height: 1.15;
+        }
+
+        .subtitle {
+            font-size: 1rem;
+            margin-bottom: 2rem;
+            max-width: 660px;
+        }
+
+        .subtitle a, .intro a, footer a {
+            color: var(--accent-strong);
+            text-underline-offset: 2px;
+        }
+
+        .meta {
+            font-size: 0.9rem;
+            color: var(--muted);
+            margin-bottom: 1.5rem;
+        }
+
+        .changelog {
+            display: inline-flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+            background: var(--accent-soft);
+            border: 1px solid var(--line);
+            border-radius: 6px;
+            padding: 0.5rem 0.9rem;
+            font-size: 0.82rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .changelog-atual,
+        .changelog-anteriores,
+        .changelog-contador {
+            flex-basis: 100%;
+            line-height: 1.55;
+        }
+
+        .changelog-anteriores summary {
+            cursor: pointer;
+            color: var(--accent-strong);
+            font-weight: 600;
+        }
+
+        .changelog-anteriores p {
+            margin-top: 0.75rem;
+        }
+
+        .changelog-contador {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+            color: var(--muted, #666);
+        }
+
+        .changelog-label {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.66rem;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--accent-strong);
+            background: var(--card);
+            padding: 0.15rem 0.5rem;
+            border-radius: 4px;
+        }
+
+        .hit-counter-inline {
+            margin-left: 0.4rem;
+            display: inline-flex;
+            align-items: center;
+        }
+
+        .hit-counter-inline img {
+            vertical-align: middle;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .stat {
+            display: flex;
+            flex-direction: column;
+            background: var(--card);
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            padding: 1rem 1.5rem;
+        }
+
+        .stat-number {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 1.9rem;
+            font-weight: 600;
+            color: var(--accent);
+            line-height: 1.2;
+            margin-bottom: 0.3rem;
+        }
+
+        .stat-label {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.68rem;
+            color: var(--muted);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            max-width: 200px;
+        }
+
+        .intro {
+            margin-bottom: 1.5rem;
+            max-width: 720px;
+        }
+
+        .toolbar {
+            background: var(--card);
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            padding: 1rem;
+            margin-bottom: 2.5rem;
+        }
+
+        #search-input {
+            width: 100%;
+            padding: 0.8rem;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.9rem;
+            color: var(--ink);
+            border: 1px solid var(--line);
+            border-radius: 6px;
+            background: var(--bg);
+        }
+
+        #search-input::placeholder {
+            color: #9AA5B1;
+        }
+
+        #search-input:focus {
+            outline: none;
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px rgba(122, 78, 20, 0.15);
+        }
+
+        .chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 0.8rem;
+        }
+
+        .chip {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.74rem;
+            padding: 0.35rem 0.8rem;
+            border-radius: 999px;
+            border: 1px solid var(--line);
+            background: var(--bg);
+            color: var(--ink);
+            cursor: pointer;
+        }
+
+        .chip:hover {
+            border-color: var(--accent);
+        }
+
+        .chip[aria-pressed="true"] {
+            background: var(--accent);
+            border-color: var(--accent);
+            color: #FFFFFF;
+        }
+
+        .chip:focus-visible, a:focus-visible, .back-to-top:focus-visible {
+            outline: 3px solid rgba(122, 78, 20, 0.4);
+            outline-offset: 2px;
+        }
+
+        .grupo {
+            margin-bottom: 3rem;
+        }
+
+        .grupo h2 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            letter-spacing: -0.01em;
+            padding-bottom: 0.5rem;
+            margin-bottom: 0.5rem;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .grupo-desc {
+            color: var(--muted);
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .caso {
+            background: var(--card);
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            border: 1px solid var(--line);
+            border-left: 3px solid var(--accent);
+            border-radius: 8px;
+            scroll-margin-top: 1rem;
+        }
+
+        .caso:target {
+            box-shadow: 0 0 0 3px rgba(122, 78, 20, 0.28);
+        }
+
+        .caso h3 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.12rem;
+            font-weight: 600;
+            line-height: 1.35;
+            margin-bottom: 0.8rem;
+        }
+
+        .caso p {
+            margin-bottom: 0.8rem;
+        }
+
+        .case-meta {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.7rem;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: var(--muted);
+            margin-bottom: 0.6rem;
+        }
+
+        .case-meta a, .case-sources a, .caso p a {
+            color: var(--accent-strong);
+            text-underline-offset: 2px;
+        }
+
+        .case-meta a:hover, .case-sources a:hover, .caso p a:hover, .subtitle a:hover, .intro a:hover, footer a:hover {
+            color: var(--accent);
+        }
+
+        .caso .case-sources {
+            font-size: 0.85rem;
+            color: var(--muted);
+            margin-bottom: 0;
+        }
+
+        .no-results {
+            text-align: center;
+            padding: 2rem;
+            color: var(--muted);
+        }
+
+        .fecho {
+            color: var(--muted);
+            font-size: 0.95rem;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        footer {
+            margin-top: 4rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--line);
+            font-size: 0.9rem;
+            color: var(--muted);
+            text-align: center;
+        }
+
+        .back-to-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background: var(--accent);
+            color: #FFFFFF;
+            border: none;
+            width: 50px;
+            height: 50px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1.2rem;
+            display: none;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .back-to-top:hover {
+            opacity: 0.85;
+        }
+
+        .back-to-top.show {
+            display: flex;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 1rem;
+            }
+
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            .stat-number {
+                font-size: 1.5rem;
+            }
+        }
+        .leia-tambem, .autor { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 1.5rem; margin-bottom: 1.5rem; }
+        .leia-tambem { border-left: 3px solid var(--accent); }
+        .leia-tambem .rotulo, .autor .rotulo { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-strong); margin-bottom: 0.5rem; }
+        .leia-tambem h3, .autor h2 { font-family: 'Space Grotesk', sans-serif; font-size: 1.15rem; font-weight: 600; margin-bottom: 0.6rem; }
+        .leia-tambem p, .autor p { margin-bottom: 0.8rem; }
+        .leia-tambem p:last-child, .autor p:last-child { margin-bottom: 0; }
+        .leia-tambem a, .autor a, .meta a { color: var(--accent-strong); text-underline-offset: 2px; }
+        .leia-tambem a:hover, .autor a:hover, .meta a:hover { color: var(--accent); }
+
+    
+        .ver-imagem { display:flex; flex-wrap:wrap; gap:0.5rem; align-items:center; margin:0.6rem 0 1rem; font-size:0.85rem; }
+        .ver-imagem span { font-family:'JetBrains Mono', monospace; font-size:0.7rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--muted); }
+        .ver-imagem a { display:inline-block; background:var(--accent-soft); color:var(--accent-strong); border:1px solid var(--accent); border-radius:999px; padding:0.25rem 0.8rem; text-decoration:none; font-weight:500; }
+        .ver-imagem a:hover { background:var(--accent); color:#fff; }
+        .fotos { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:0.8rem; margin:0.8rem 0 1.2rem; }
+        .fotos figure, figure.diagrama { margin:0; }
+        .fotos img { width:100%; height:220px; object-fit:cover; border-radius:6px; border:1px solid var(--line); display:block; background:var(--line); }
+        figure.diagrama { margin:1rem 0 1.2rem; }
+        .fotos figcaption, figure.diagrama figcaption { font-size:0.78rem; color:var(--muted); margin-top:0.35rem; line-height:1.4; }
+        .fotos figcaption a { color:var(--muted); }
+    
+        .manchete { background: var(--accent-soft); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 8px; padding: 1.5rem; margin-bottom: 2rem; }
+        .manchete .rotulo, .leia-tambem .rotulo { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-strong); margin-bottom: 0.5rem; }
+        .manchete p { font-size: 1.05rem; }
+        .manchete a { color: var(--accent-strong); text-underline-offset: 2px; }
+        h3.subgrupo { font-family: 'Space Grotesk', sans-serif; font-size: 1.2rem; font-weight: 600; margin: 2rem 0 1rem; }
+        .tabela-rolagem { overflow-x: auto; margin-bottom: 2rem; background: var(--card); border: 1px solid var(--line); border-radius: 8px; }
+        table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+        th, td { text-align: left; padding: 0.7rem 0.9rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+        th { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-strong); background: var(--accent-soft); }
+        tr:last-child td { border-bottom: none; }
+        td a { color: var(--accent-strong); text-underline-offset: 2px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="tagline">História do Jornalismo · achados da semana<span class="cursor" aria-hidden="true"></span></div>
+            <h1>Achados da semana</h1>
+            <p class="subtitle">Documentos, acervos e casos, antigos e de agora, que ajudam a entender como o jornalismo chegou até aqui. Toda semana, uma nova leva, conferida em fonte e com o link para você ver com os próprios olhos. Companhia das anedotas do <a href="./">Além do pitoresco</a>.</p>
+            <div class="meta"><strong><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/professorarturaraujo/">Artur Araújo</a></strong> · Jornalismo, PUC-Campinas · <a target="_blank" rel="noopener noreferrer" href="https://professorarturaraujo.com">professorarturaraujo.com</a><br>Primeira leva em 15 de dezembro de 2026</div>
+            <div class="changelog">
+                <span class="changelog-label">O que mudou</span>
+                <div class="changelog-atual">15 de dezembro de 2026: primeira leva, com nove achados: o fim do jornal Extra, a Hemeroteca Digital fora do ar, o Great Moon Hoax de 1835, a Relation de Estrasburgo, as notícias manuscritas dos Fugger, o Jornal do Brasil no dia seguinte ao AI-5, as franquias do Pasquim, o Repórter Esso e as telerreportagens da TV Tupi.</div>
+                <div class="changelog-contador">
+                    <span class="hit-counter-inline">
+                    <img src="https://hits.sh/araujofamilia.github.io/alem-do-pitoresco/achados.html.svg?style=flat-square&amp;label=leituras&amp;color=0e1420&amp;labelColor=7a4e14" alt="Número de leituras desta página" width="70" height="20" loading="lazy">
+                    </span>
+                </div>
+            </div>
+            <div class="hero-stats"><div class="stat"><div class="stat-number" id="stat-rodadas">...</div><div class="stat-label">Levas semanais</div></div><div class="stat"><div class="stat-number" id="stat-achados">...</div><div class="stat-label">Achados conferidos</div></div></div>
+        </header>
+
+        <main>
+            <p class="intro">Cada leva abre com o destaque da semana e segue com um achado por vez: o que é, por que importa para a história do jornalismo e onde ver. Há de tudo, de jornais do século XVII a um jornal que fechou no último domingo, porque a história da imprensa também está acontecendo agora. A página acompanha a disciplina História do Jornalismo, na PUC-Campinas, mas é aberta a quem se interessar.</p>
+
+            <section class="grupo rodada" id="leva-2026-12-15">
+                <h2>15 de dezembro de 2026</h2>
+                <p class="grupo-desc">Primeira leva: de onde veio o jornal, como a notícia virou mercadoria e o que acontece quando ela deixa de vender.</p>
+
+                <div class="manchete">
+                    <div class="rotulo">Destaque da semana</div>
+                    <p>O jornal <strong>Extra</strong>, do Grupo Globo, circulou pela última vez no domingo, 13 de dezembro de 2026, depois de 28 anos. Estreou em 5 de abril de 1998, chegou a ser o jornal de maior circulação do país e se despediu com um megapôster das capas que marcaram sua história. Um jornal mais novo que os pais de muitos estudantes de hoje nasceu, liderou e acabou diante dos olhos deles: a história do jornalismo não é só coisa de museu. <a href="#extra">Leia o achado</a>.</p>
+                </div>
+
+                <h3 class="subgrupo">Os achados</h3>
+                <div class="tabela-rolagem">
+                <table>
+                    <thead><tr><th>Achado</th><th>Tema</th><th>Quando</th></tr></thead>
+                    <tbody>
+                        <tr><td><a href="#extra">O fim do Extra</a></td><td>A notícia como mercadoria, a crise do jornal impresso</td><td>1998 a 2026</td></tr>
+                        <tr><td><a href="#hemeroteca">A Hemeroteca Digital fora do ar por 26 dias</a></td><td>O jornal como memória e fonte histórica</td><td>Setembro e outubro de 2026</td></tr>
+                        <tr><td><a href="#moon-hoax">Great Moon Hoax, a vida na Lua do The Sun</a></td><td>Penny press, o jornal de um centavo</td><td>1835</td></tr>
+                        <tr><td><a href="#relation">Relation, de Johann Carolus</a></td><td>O primeiro jornal impresso</td><td>1605 a 1609</td></tr>
+                        <tr><td><a href="#fugger">Fuggerzeitungen, as notícias manuscritas dos Fugger</a></td><td>O jornal antes do jornal</td><td>1568 a 1605</td></tr>
+                        <tr><td><a href="#jb-ai5">A "previsão do tempo" do Jornal do Brasil</a></td><td>Censura e resistência</td><td>14 de dezembro de 1968</td></tr>
+                        <tr><td><a href="#pasquim">As franquias do Pasquim em São Paulo e no Rio Grande do Sul</a></td><td>Imprensa alternativa</td><td>1986</td></tr>
+                        <tr><td><a href="#reporter-esso">Repórter Esso, a testemunha que tinha dono</a></td><td>Rádio</td><td>1941 a 1968</td></tr>
+                        <tr><td><a href="#fundo-tupi">As telerreportagens da TV Tupi</a></td><td>Televisão</td><td>1950 a 1980</td></tr>
+                    </tbody>
+                </table>
+                </div>
+
+                <article class="caso achado" id="extra">
+                    <div class="case-meta">A notícia como mercadoria · 1998 a 2026</div>
+                    <h3>O fim do Extra</h3>
+                    <p><strong>O que é.</strong> O Grupo Globo encerrou o Extra no impresso e no digital. Os funcionários souberam em 8 de dezembro de 2026, e a última edição foi anunciada para o domingo, 13 de dezembro, com homenagens aos leitores e um megapôster das capas marcantes. O Globo também acabou com seus jornais de bairro na mesma semana. Os números contam a curva: segundo o IVC (Instituto Verificador de Circulação, que audita as tiragens), o Extra vendia em média 341 mil exemplares por dia em novembro de 2006, mais que a Folha de S.Paulo (312 mil); em 2025, estava em cerca de 13 mil.</p>
+                    <p><strong>Por que importa.</strong> O jornal popular nasceu, no século XIX, para vender: preço baixo, manchete forte, leitor na banca. O Extra foi um herdeiro bem-sucedido dessa fórmula e, em menos de vinte anos, perdeu mais de 95% da circulação. A pergunta que ele deixa é das mais antigas da história do jornalismo, posta ao contrário: se a notícia virou mercadoria, o que acontece quando ela deixa de vender? Quem publica, para quem, com que técnica e sob que poder, quatro perguntas que servem para qualquer jornal de qualquer época, valem também para o último deles.</p>
+                    <p class="case-sources">Para ler: <a target="_blank" rel="noopener noreferrer" href="https://meioemensagem.com.br/midia/grupo-globo-encerra-jornal-extra-no-impresso-e-digital">Meio &amp; Mensagem, 8/12/2026, Bárbara Sacchitiello</a> · <a target="_blank" rel="noopener noreferrer" href="https://braziljournal.com/extra-extra-o-triste-fim-de-mais-um-jornal">Brazil Journal, "EXTRA, EXTRA: o (triste) fim de mais um jornal"</a> · <a target="_blank" rel="noopener noreferrer" href="https://revistaoeste.com/imprensa/globo-encerra-jornal-extra-demissoes/">Revista Oeste, 8/12/2026, com os números do IVC</a> · <a target="_blank" rel="noopener noreferrer" href="https://diariodopara.com.br/cotidiano/do-adeus-a-memoria-relembre-capas-iconicas-que-marcaram-a-historia-do-jornal-extra/">Diário do Pará, com capas que marcaram o jornal</a>.</p>
+                </article>
+
+                <article class="caso achado" id="hemeroteca">
+                    <div class="case-meta">O jornal como memória · setembro e outubro de 2026</div>
+                    <h3>Quando a Hemeroteca Digital saiu do ar</h3>
+                    <p><strong>O que é.</strong> A Hemeroteca Digital da Biblioteca Nacional, onde estão digitalizados séculos de jornais e revistas brasileiros, ficou fora do ar de 23 de setembro a 19 de outubro de 2026, cerca de 26 dias, por problemas de desempenho, segundo a Fundação Biblioteca Nacional. Voltou sem perdas. Para ter uma ideia do tamanho do apagão: de janeiro a agosto de 2026, o acervo teve 62,3 milhões de acessos, uns 256 mil por dia. O historiador Rafael Mattoso, à CBN, resumiu: uma biblioteca digital "não é um luxo, é infraestrutura".</p>
+                    <p><strong>Por que importa.</strong> O jornal de ontem é a fonte de quem escreve a história de hoje. Sem os arquivos, não há como saber o que se disse, quando e como, e o passado fica entregue à memória de cada um. Os 26 dias de apagão mostram como esse arquivo é frágil e como dependemos dele. Fica uma dica de método para quem pesquisa em acervo digital: anote sempre o link, a data de acesso e a referência completa de tudo o que consultar, e guarde o material em pastas.</p>
+                    <p class="case-sources">Para ler: <a target="_blank" rel="noopener noreferrer" href="https://diariodorio.com/educacao/2026/10/19/acervo-digital-da-biblioteca-nacional-volta-ao-ar-apos-paralisacao.html">Diário do Rio, 19/10/2026, João Agner</a> · <a target="_blank" rel="noopener noreferrer" href="https://www.jb.com.br/ciencia-e-tecnologia/internet/2026/12/1061743-quando-a-biblioteca-digital-sai-do-ar-a-pesquisa-para.html">Jornal do Brasil, 4/12/2026, com dicas práticas de pesquisa</a> · <a target="_blank" rel="noopener noreferrer" href="https://bndigital.bn.gov.br/hemeroteca-digital/">a própria Hemeroteca Digital</a>.</p>
+                </article>
+
+                <article class="caso achado" id="moon-hoax">
+                    <div class="case-meta">Penny press · Nova York, 1835</div>
+                    <h3>Great Moon Hoax: a vida na Lua que vendeu jornal</h3>
+                    <p><strong>O que é.</strong> A partir de 25 de agosto de 1835, o The Sun, jornal de Nova York vendido a um centavo, publicou uma série de seis artigos sobre supostas descobertas de vida na Lua, atribuídas ao astrônomo John Herschel. A primeira parte saiu com o título "Great Astronomical Discoveries Lately Made by Sir John Herschel". Era tudo invenção. Vários jornais denunciaram a farsa poucos dias depois, em 29 de agosto, mas o The Sun já tinha vendido o que queria vender.</p>
+                    <p><strong>Por que importa.</strong> O The Sun, fundado em 1833, foi um dos pioneiros da penny press, os jornais de um centavo vendidos na rua por jornaleiros. Até então, o jornal vivia de assinantes ricos e de partidos; a partir dali, passou a viver de vender muitos exemplares e de atrair anunciantes. Mudou o modelo de negócio, mudou o texto: a sensação passou a ser um produto. O caso de 1835 é o avô de muita coisa que circula hoje, do caça-clique à desinformação que dá audiência.</p>
+                    <p class="case-sources">Para ler: <a target="_blank" rel="noopener noreferrer" href="http://hoaxes.org/text/display/the_great_moon_hoax_of_1835_text/">o texto da primeira parte, no Museum of Hoaxes</a> (com links para as outras cinco) · <a target="_blank" rel="noopener noreferrer" href="https://blogs.loc.gov/folklife/2014/08/the-great-moon-hoax/">Library of Congress, Stephanie Hall, 26/08/2014</a>, com indicação da litografia da época no acervo da biblioteca.</p>
+                </article>
+
+                <article class="caso achado" id="relation">
+                    <div class="case-meta">O primeiro jornal impresso · Estrasburgo, 1605 a 1609</div>
+                    <h3>Relation, de Johann Carolus</h3>
+                    <p><strong>O que é.</strong> A "Relation aller Fürnemmen und gedenckwürdigen Historien" era um semanário impresso por Johann Carolus em Estrasburgo, cidade então de língua alemã. A Associação Mundial de Jornais o reconhece como o primeiro jornal impresso. A prova de que já existia em 1605 é uma petição de Carolus às autoridades pedindo proteção contra quem reimprimia o seu jornal. O volume mais antigo que sobreviveu é o de 1609, guardado na Universidade de Heidelberg e digitalizado: dá para folhear na internet.</p>
+                    <p><strong>Por que importa.</strong> Mesmo sem ler alemão antigo, dá para ver na página o que faz de um impresso um jornal: data, cidade de origem de cada notícia, periodicidade fixa. E a petição de 1605 conta uma história reveladora: o primeiro jornal impresso já nasce como negócio, pedindo ao poder que proteja o seu mercado. Antes de imprimir, aliás, Carolus vendia notícias escritas à mão para assinantes ricos, o que leva ao próximo achado.</p>
+                    <p class="case-sources">Para ver: <a target="_blank" rel="noopener noreferrer" href="https://digi.ub.uni-heidelberg.de/diglit/relation">o volume de 1609 digitalizado, Biblioteca da Universidade de Heidelberg</a> · <a target="_blank" rel="noopener noreferrer" href="https://data.bnf.fr/en/ark:/12148/cb45449535w.pdf">ficha da Biblioteca Nacional da França</a> · <a target="_blank" rel="noopener noreferrer" href="https://historyofinformation.com/detail.php?id=34">History of Information, sobre a passagem do manuscrito ao impresso</a>.</p>
+                </article>
+
+                <article class="caso achado" id="fugger">
+                    <div class="case-meta">O jornal antes do jornal · Augsburgo, 1568 a 1605</div>
+                    <h3>Fuggerzeitungen, as notícias escritas à mão dos Fugger</h3>
+                    <p><strong>O que é.</strong> Os Fugger, banqueiros de Augsburgo, na atual Alemanha, recebiam de correspondentes espalhados pela Europa cartas com notícias de cada cidade: guerras, preços, mortes de reis, naufrágios. A coleção, de 1568 a 1605, soma 27 volumes e está hoje na Biblioteca Nacional da Áustria. Um projeto da Universidade de Viena pôs tudo na internet, com fac-símiles de todos os volumes, índice por data, lugar de envio e pessoas citadas, e uma linha do tempo.</p>
+                    <p><strong>Por que importa.</strong> É o jornal antes do jornal: o conteúdo (notícias de várias cidades, em sequência) é quase o mesmo da Relation impressa. Comparar uma folha dos Fugger com uma página de Carolus ajuda a responder uma pergunta que parece simples: se o conteúdo era o mesmo, o que a prensa mudou? A resposta passa por escala, preço, periodicidade e, sobretudo, por quem podia ler.</p>
+                    <p class="case-sources">Para ver: <a target="_blank" rel="noopener noreferrer" href="https://fuggerzeitungen.univie.ac.at/en">The Fugger newsletters, Universidade de Viena</a> (em inglês e alemão; os fac-símiles também estão no ANNO, da Biblioteca Nacional da Áustria).</p>
+                </article>
+
+                <article class="caso achado" id="jb-ai5">
+                    <div class="case-meta">Censura e resistência · Rio de Janeiro, 14 de dezembro de 1968</div>
+                    <h3>A "previsão do tempo" do Jornal do Brasil no dia seguinte ao AI-5</h3>
+                    <p><strong>O que é.</strong> Em 13 de dezembro de 1968, a ditadura baixou o Ato Institucional nº 5, que fechou o Congresso e endureceu a censura. No dia seguinte, o Jornal do Brasil pôs no alto da primeira página, ao lado do logotipo, uma falsa previsão do tempo, que começava assim: "Tempo negro. Temperatura sufocante. O ar está irrespirável." A nota seguia com ventos fortes varrendo o país, máxima de 38 graus em Brasília e mínima de 5 nas Laranjeiras. Nesta semana, o episódio completa 58 anos.</p>
+                    <p><strong>Por que importa.</strong> Os números eram um código: o 38 aludia ao Ato Complementar nº 38, que fechou o Congresso; o 5, ao AI-5; as Laranjeiras, ao palácio do Rio onde o ato foi anunciado. Sem poder dizer, o jornal disse de outro jeito, e o leitor atento entendeu. É um dos exemplos mais conhecidos de como a imprensa brasileira resistiu à censura com as armas que tinha, ao lado das receitas de bolo e dos versos de Camões que mais tarde ocupariam o lugar das notícias cortadas.</p>
+                    <p class="case-sources">Para ler: <a target="_blank" rel="noopener noreferrer" href="https://www.ufrgs.br/humanista/2018/12/14/50-anos-depois-entenda-o-que-significou-o-ai-5/">UFRGS, Humanista, com a transcrição da nota</a> · <a target="_blank" rel="noopener noreferrer" href="https://sul21.com.br/?p=107690">Sul21, sobre como a nota foi feita</a>. A edição está na Hemeroteca Digital (Jornal do Brasil, década de 1960, 14/12/1968).</p>
+                </article>
+
+                <article class="caso achado" id="pasquim">
+                    <div class="case-meta">Imprensa alternativa · São Paulo e Porto Alegre, 1986</div>
+                    <h3>As franquias do Pasquim chegam à BNDigital</h3>
+                    <p><strong>O que é.</strong> O Pasquim, semanário de humor e política criado no Rio em 1969, já tinha suas 1.072 edições tradicionais digitalizadas pela Biblioteca Nacional. Em maio de 2026, entraram também 114 edições das franquias regionais de 1986: 56 de São Paulo, coordenadas por Paulo Markun e Manoel Canabarro, e 58 do Rio Grande do Sul, sob Flávio Braga (faltam os números 18 e 39), com uma seção de memórias de colaboradores. Estão também na Hemeroteca.</p>
+                    <p><strong>Por que importa.</strong> O Pasquim foi o símbolo da imprensa alternativa que enfrentou a ditadura com humor. As franquias de 1986, já na redemocratização, mostram o que veio depois: uma marca famosa tentando se reinventar, em outras cidades, quando a censura que lhe dava razão de ser tinha acabado. Comparar uma capa carioca dos anos 1970 com uma paulista de 1986 é um bom jeito de pensar o que sobra da imprensa de resistência quando o inimigo vai embora.</p>
+                    <p class="case-sources">Para ler: <a target="_blank" rel="noopener noreferrer" href="https://diariodorio.com/acervo-digital-das-franquias-do-pasquim-estao-disponiveis-na-biblioteca-nacional/">Diário do Rio, 26/05/2026, Altair Alves</a>.</p>
+                </article>
+
+                <article class="caso achado" id="reporter-esso">
+                    <div class="case-meta">Rádio · 1941 a 1968</div>
+                    <h3>Repórter Esso, a testemunha que tinha dono</h3>
+                    <p><strong>O que é.</strong> Na série "Rádio Nacional 90 anos em 90 histórias", a Radioagência Nacional publicou em 20 de julho de 2026 uma reportagem em áudio (de Guilherme Strozi e Raquel Júnia, com edição de Sumaia Villela) sobre o Repórter Esso, com os pesquisadores Luciano Klöckner e Marcelo Abud. A reportagem traz trechos da última transmissão no rádio, em 31 de dezembro de 1968, e do manual de redação de Heron Domingues, a voz mais conhecida do programa.</p>
+                    <p><strong>Por que importa.</strong> O Repórter Esso ensinou o Brasil a ouvir notícia: texto curto, direto, no horário certo, com o bordão de "testemunha ocular da história". Mas tinha dono. Era financiado pela petroleira americana Esso e supervisionado pela United Press Associations (UPA), agência de notícias americana, e não noticiava a campanha "O Petróleo é Nosso", que defendia o monopólio estatal do petróleo. Revolucionou o radiojornalismo e, ao mesmo tempo, servia a interesses. As duas coisas são verdade, e é isso que faz dele um caso tão bom para pensar quem fala e a quem serve.</p>
+                    <p class="case-sources">Para ouvir: <a target="_blank" rel="noopener noreferrer" href="https://agenciabrasil.ebc.com.br/radioagencia-nacional/radio-nacional-90-anos-em-90-historias/reporter-esso-revolucionou-jornalismo-mas-defendia-interesses-dos-eua">Agência Brasil, 20/07/2026</a> (o áudio pode ser baixado em MP3).</p>
+                </article>
+
+                <article class="caso achado" id="fundo-tupi">
+                    <div class="case-meta">Televisão · 1950 a 1980</div>
+                    <h3>As telerreportagens da TV Tupi</h3>
+                    <p><strong>O que é.</strong> A Cinemateca Brasileira guarda o Fundo Tupi, cerca de 180 mil rolos de telerreportagens da TV Tupi, a primeira emissora do país, de 1950 a 1980, incluindo o Repórter Esso na TV (1952 a 1970). O primeiro lote de 226 reportagens digitalizadas está aberto no Banco de Conteúdos Culturais. Há, por exemplo, uma entrevista com Leonel Brizola (1961), protestos de 1964 e o primeiro transplante de coração feito em São Paulo (maio de 1968). A Revista USP 148, de janeiro a março de 2026, dedicou um dossiê ao acervo.</p>
+                    <p><strong>Por que importa.</strong> Durante muito tempo, a história da imprensa foi contada quase só pelo papel, porque era o que sobrava. Com acervos como esse, a televisão também vira fonte histórica, como defende Eduardo Morettin no artigo do dossiê. Um bom exercício: assistir à telerreportagem de um fato de 1964 ou 1968 e depois procurar o mesmo fato num jornal impresso do dia, na Hemeroteca. O que a imagem mostra que o texto não mostra, e o contrário?</p>
+                    <p class="case-sources">Para ler e ver: <a target="_blank" rel="noopener noreferrer" href="https://revistapesquisa.fapesp.br/reliquias-do-telejornalismo/">Revista Pesquisa FAPESP, "Relíquias do telejornalismo", edição 358, dez/2025</a> · <a target="_blank" rel="noopener noreferrer" href="https://revistas.usp.br/revusp/es/article/view/245735">Eduardo Morettin, Revista USP 148</a>.</p>
+                </article>
+
+                <div class="leia-tambem lacunas">
+                    <div class="rotulo">Ainda em aberto</div>
+                    <p>Algumas pistas desta semana ficaram sem confirmação e, por isso, fora da página: um relato publicado depois de 13/12/2026 sobre a circulação da última edição do Extra; uma edição nova do Atlas da Notícia, o levantamento dos desertos de notícia no Brasil (o dado mais recente encontrado é antigo: 2.712 municípios sem veículo local); uma nota de jornal estrangeiro de 16/12/1968 sobre o Jornal do Brasil depois do AI-5; e uma frase atribuída a Johann Carolus pedindo desculpas aos leitores por não conferir as notícias. Se você tiver alguma dessas fontes, escreva.</p>
+                </div>
+            </section>
+
+            <p class="fecho">Conhece um documento, acervo ou caso que ajude a contar a história do jornalismo? Escreva para o autor pelo <a target="_blank" rel="noopener noreferrer" href="https://professorarturaraujo.com">site</a>. Veja também as anedotas do <a href="./">Além do pitoresco</a>.</p>
+        </main>
+
+        <footer>
+            <p>Achados da semana · História do Jornalismo · Artur Araújo · <a href="./">Além do pitoresco</a> · <a target="_blank" rel="noopener noreferrer" href="https://araujofamilia.github.io/guia-fontes-digitais/guia-fontes-digitais.html">Guia de Fontes Digitais</a></p>
+            <button class="back-to-top" id="back-to-top" aria-label="Voltar ao topo">↑</button>
+        </footer>
+    </div>
+
+    <script>
+        document.getElementById('stat-rodadas').textContent = document.querySelectorAll('.rodada').length;
+        document.getElementById('stat-achados').textContent = document.querySelectorAll('.achado').length;
+        const topo = document.getElementById('back-to-top');
+        window.addEventListener('scroll', () => { topo.classList.toggle('show', window.pageYOffset > 300); });
+        topo.addEventListener('click', () => { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+    </script>
+</body>
+</html>
